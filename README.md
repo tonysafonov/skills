@@ -17,6 +17,7 @@ Every skill repo also explains how to use it with other agents.
 | Skill | What it does |
 |---|---|
 | [**howmanyusers**](https://github.com/tonysafonov/howmanyusers) | How many users can your app hold? Load-test, profile and fix a backend the way Arjay McCandless scores servers: a code pre-scan, two rented VPS, realistic users from your analytics, 5-minute holds, CPU prices and profiles, a fix ladder, a chaos test, an honest report. Case studies: a Python framework 220 → 1,400 users on the same 2-vCPU box; Python vs TypeScript on the same night. |
+| [**codex-migration**](https://github.com/tonysafonov/claude-codex) | Two skills to migrate workflows from Claude Code to Codex and verify parity for instructions, tools, hooks, permissions, and settings. |
 
 More are coming as they're good enough to share.
 

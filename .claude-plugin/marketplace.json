@@ -20,6 +20,20 @@
         "url": "https://github.com/tonysafonov/howmanyusers.git"
       },
       "homepage": "https://github.com/tonysafonov/howmanyusers"
+    },
+    {
+      "name": "codex-migration",
+      "description": "Migrate project workflows between Claude Code and Codex and verify parity with repeatable checks.",
+      "author": {
+        "name": "Anton Safonov"
+      },
+      "category": "development",
+      "keywords": ["claude-code", "codex", "agent-skills", "migration", "mcp", "hooks"],
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tonysafonov/claude-codex.git"
+      },
+      "homepage": "https://github.com/tonysafonov/claude-codex"
     }
   ]
 }
