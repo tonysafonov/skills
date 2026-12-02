@@ -16,7 +16,7 @@ Every skill repo also explains how to use it with other agents.
 
 | Skill | What it does |
 |---|---|
-| [**howmanyusers**](https://github.com/tonysafonov/howmanyusers) | How many users can your app hold? Load-test, profile and fix a backend the way Arjay McCandless scores servers: a code pre-scan, two rented VPS, realistic users from your analytics, 5-minute holds, CPU prices and profiles, a fix ladder, a chaos test, an honest report. Case studies: a Python framework 220 → 1,400 users on the same 2-vCPU box; Python vs TypeScript on the same night. |
+| [**howmanyusers**](https://github.com/tonysafonov/howmanyusers) | Find how many users your backend can sustain with Arjay McCandless’s load-testing method. Run a code pre-scan or simulate real user journeys, confirm capacity with a five-minute hold, and profile bottlenecks. [Starter Bench case study](https://github.com/tonysafonov/starter-bench). |
 | [**codex-migration**](https://github.com/tonysafonov/claude-codex) | Two skills to migrate workflows from Claude Code to Codex and verify parity for instructions, tools, hooks, permissions, and settings. |
 
 More are coming as they're good enough to share.
