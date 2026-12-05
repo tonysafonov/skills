@@ -19,6 +19,7 @@ Every skill repo also explains how to use it with other agents.
 | [**howmanyusers**](https://github.com/tonysafonov/howmanyusers) | How many users can your backend handle? Load-tests it, finds the bottleneck, checks the fix. [Case study](https://github.com/tonysafonov/starter-bench) |
 | [**codex-migration**](https://github.com/tonysafonov/claude-codex) | Moves your Claude Code setup to Codex and checks that nothing broke. |
 | [**mcp-diet**](https://github.com/tonysafonov/mcp-diet) | How much of your agent's context does an MCP server eat? Measures it and cuts it. Case: Yandex Tracker, 24.8k → 1.2k tokens ([yandex-tracker-mcp-lite](https://github.com/tonysafonov/yandex-tracker-mcp-lite)) |
+| [**adr**](https://github.com/tonysafonov/adr) | Your agents forget why the code is the way it is. Records each decision from the sessions where it was made, and shows it to any agent that opens the code it governs. |
 
 More are coming as they're good enough to share.
 
