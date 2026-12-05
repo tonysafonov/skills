@@ -34,6 +34,26 @@
         "url": "https://github.com/tonysafonov/claude-codex.git"
       },
       "homepage": "https://github.com/tonysafonov/claude-codex"
+    },
+    {
+      "name": "mcp-diet",
+      "description": "Measure and cut what an MCP server costs an agent's context: tool definitions, answers, server instructions for tool search. Before/after numbers, slimming patterns, a real-agent check. Case: Yandex Tracker, 71 tools / ~24.8k tokens to 9 tools / ~1.2k.",
+      "author": {
+        "name": "Anton Safonov"
+      },
+      "category": "development",
+      "keywords": [
+        "mcp",
+        "mcp-server",
+        "tokens",
+        "context-window",
+        "tool-search"
+      ],
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tonysafonov/mcp-diet.git"
+      },
+      "homepage": "https://github.com/tonysafonov/mcp-diet"
     }
   ]
 }
