@@ -8,7 +8,7 @@ and each ships with the numbers from it.
 | [**howmanyusers**](https://github.com/tonysafonov/howmanyusers) | You find out how many users your backend holds when it falls over | `/howmanyusers:howmanyusers` | 1,300 concurrent users on 2 vCPU, bottleneck found and fixed ([case study](https://github.com/tonysafonov/starter-bench)) |
 | [**mcp-diet**](https://github.com/tonysafonov/mcp-diet) | An MCP server quietly eats your agent's context | `/mcp-diet:mcp-diet` | Yandex Tracker: 24.8k → 1.2k tokens of tool definitions ([server](https://github.com/tonysafonov/yandex-tracker-mcp-lite)) |
 | [**adr**](https://github.com/tonysafonov/adr) | Agents forget why the code is the way it is, and "fix" deliberate decisions | `/adr:adr` | 72 decisions recorded on a production app, shown to agents when they open the code they govern |
-| [**codex-migration**](https://github.com/tonysafonov/claude-codex) | Moving a Claude Code setup to Codex breaks things silently | `/codex-migration:claude-to-codex-migration`, then `/codex-migration:claude-codex-parity` | Repeatable parity checks after the move |
+| [**codex-migration**](https://github.com/tonysafonov/claude-codex) | Moving a Claude Code setup to Codex breaks things silently | `/codex-migration:codex-migrate`, then `/codex-migration:codex-parity` | Repeatable parity checks after the move |
 
 ## Install
 
