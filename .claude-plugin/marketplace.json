@@ -17,7 +17,8 @@
       "keywords": ["load-testing", "performance", "capacity-planning", "k6", "profiling"],
       "source": {
         "source": "url",
-        "url": "https://github.com/tonysafonov/howmanyusers.git"
+        "url": "https://github.com/tonysafonov/howmanyusers.git",
+        "ref": "v0.1.1"
       },
       "homepage": "https://github.com/tonysafonov/howmanyusers"
     },
@@ -31,7 +32,8 @@
       "keywords": ["claude-code", "codex", "agent-skills", "migration", "mcp", "hooks"],
       "source": {
         "source": "url",
-        "url": "https://github.com/tonysafonov/claude-codex.git"
+        "url": "https://github.com/tonysafonov/claude-codex.git",
+        "ref": "v0.2.0"
       },
       "homepage": "https://github.com/tonysafonov/claude-codex"
     },
@@ -51,7 +53,8 @@
       ],
       "source": {
         "source": "url",
-        "url": "https://github.com/tonysafonov/mcp-diet.git"
+        "url": "https://github.com/tonysafonov/mcp-diet.git",
+        "ref": "v0.2.1"
       },
       "homepage": "https://github.com/tonysafonov/mcp-diet"
     },
@@ -65,7 +68,8 @@
       "keywords": ["adr", "architecture-decision-records", "documentation", "hooks", "decision-log"],
       "source": {
         "source": "url",
-        "url": "https://github.com/tonysafonov/adr.git"
+        "url": "https://github.com/tonysafonov/adr.git",
+        "ref": "v0.2.2"
       },
       "homepage": "https://github.com/tonysafonov/adr"
     }
