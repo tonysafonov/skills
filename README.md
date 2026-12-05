@@ -1,27 +1,45 @@
 # skills
 
-Agent skills I use on real apps, each in its own repo, all installable from this catalog.
+**Agent skills that measure before they claim.** Each one came out of a production app I build and run,
+and each ships with the numbers from it.
+
+| Skill | The problem | Say | Proof |
+|---|---|---|---|
+| [**howmanyusers**](https://github.com/tonysafonov/howmanyusers) | You find out how many users your backend holds when it falls over | "how many users can this server hold?" | 1,300 concurrent users on 2 vCPU, bottleneck found and fixed ([case study](https://github.com/tonysafonov/starter-bench)) |
+| [**mcp-diet**](https://github.com/tonysafonov/mcp-diet) | An MCP server quietly eats your agent's context | "my MCP eats tokens" | Yandex Tracker: 24.8k → 1.2k tokens of tool definitions ([server](https://github.com/tonysafonov/yandex-tracker-mcp-lite)) |
+| [**adr**](https://github.com/tonysafonov/adr) | Agents forget why the code is the way it is, and "fix" deliberate decisions | `/adr:adr` or "record this decision" | 72 decisions recorded on a production app, shown to agents when they open the code they govern |
+| [**codex-migration**](https://github.com/tonysafonov/claude-codex) | Moving a Claude Code setup to Codex breaks things silently | "migrate this repo to Codex" | Repeatable parity checks after the move |
 
 ## Install
 
 ```bash
 claude plugin marketplace add tonysafonov/skills
-claude plugin install <skill>@tonysafonov
+claude plugin install adr@tonysafonov        # or howmanyusers, mcp-diet, codex-migration
 ```
 
-Or one skill in one step (Claude Code 2.1.275+): `claude plugin install <skill> --marketplace tonysafonov/skills`.
-Every skill repo also explains how to use it with other agents.
+All four at once:
 
-## Skills
+```bash
+for s in howmanyusers mcp-diet adr codex-migration; do claude plugin install "$s@tonysafonov"; done
+```
 
-| Skill | What it does |
-|---|---|
-| [**howmanyusers**](https://github.com/tonysafonov/howmanyusers) | How many users can your backend handle? Load-tests it, finds the bottleneck, checks the fix. [Case study](https://github.com/tonysafonov/starter-bench) |
-| [**codex-migration**](https://github.com/tonysafonov/claude-codex) | Moves your Claude Code setup to Codex and checks that nothing broke. |
-| [**mcp-diet**](https://github.com/tonysafonov/mcp-diet) | How much of your agent's context does an MCP server eat? Measures it and cuts it. Case: Yandex Tracker, 24.8k → 1.2k tokens ([yandex-tracker-mcp-lite](https://github.com/tonysafonov/yandex-tracker-mcp-lite)) |
-| [**adr**](https://github.com/tonysafonov/adr) | Your agents forget why the code is the way it is. Records each decision from the sessions where it was made, and shows it to any agent that opens the code it governs. |
+- **Updates:** Claude Code starts third-party marketplaces with auto-update off. Turn it on in
+  `/plugin` → Marketplaces → tonysafonov → Enable auto-update, or update one plugin with
+  `claude plugin update <skill>@tonysafonov`.
+- **Commands are prefixed** with the plugin name, for example `/adr:adr`. Asking in plain words works too.
+- **Codex, Cursor and others:** copy a repo's `skills/` folder into your agent's skills folder. Each repo
+  says which parts are Claude Code only.
 
-More are coming as they're good enough to share.
+## Make them yours
+
+These are starting points. Fork them and edit them. Keep personal settings in your `CLAUDE.md` or
+`AGENTS.md`, so updates don't overwrite them. Issues with what went wrong in a real session are the most
+useful kind.
+
+## Who I am
+
+Anton Safonov. I build and run a production web and Telegram app solo, with agents writing most of the
+code. These skills are what keeps that code honest. More at [tonysafonov.com](https://tonysafonov.com).
 
 ## Also by me
 
