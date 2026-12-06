@@ -72,6 +72,21 @@
         "ref": "v0.2.2"
       },
       "homepage": "https://github.com/tonysafonov/adr"
+    },
+    {
+      "name": "goalpost",
+      "description": "Tests your coding agent can't game: a scored audit of the test setup, harness recipes (real Postgres per test, parallel runs, inherited contract suites), and enforcement: a Stop hook that runs the affected tests, a test lock, an edit watch and a CI check that fails PRs which weaken the suite.",
+      "author": {
+        "name": "Anton Safonov"
+      },
+      "category": "development",
+      "keywords": ["testing", "test-integrity", "hooks", "pytest", "vitest", "reward-hacking"],
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tonysafonov/goalpost.git",
+        "ref": "v0.2.0"
+      },
+      "homepage": "https://github.com/tonysafonov/goalpost"
     }
   ]
 }

@@ -8,19 +8,20 @@ and each ships with the numbers from it.
 | [**howmanyusers**](https://github.com/tonysafonov/howmanyusers) | You find out how many users your backend holds when it falls over | `/howmanyusers:howmanyusers` | 1,300 concurrent users on 2 vCPU, bottleneck found and fixed ([case study](https://github.com/tonysafonov/starter-bench)) |
 | [**mcp-diet**](https://github.com/tonysafonov/mcp-diet) | An MCP server quietly eats your agent's context | `/mcp-diet:mcp-diet` | Yandex Tracker: 24.8k → 1.2k tokens of tool definitions ([server](https://github.com/tonysafonov/yandex-tracker-mcp-lite)) |
 | [**adr**](https://github.com/tonysafonov/adr) | Agents forget why the code is the way it is, and "fix" deliberate decisions | `/adr:adr` | 72 decisions recorded on a production app, shown to agents when they open the code they govern |
+| [**goalpost**](https://github.com/tonysafonov/goalpost) | Your agent gets green by editing, skipping or deleting the tests | `/goalpost:goalpost` | Production FastAPI monorepo: test setup 12 → 18/20, one-file runs 18.7 → 10.5 s, a core change the Stop hook used to wave through now blocks ([runs](https://github.com/tonysafonov/goalpost/tree/main/evals/runs)) |
 | [**codex-migration**](https://github.com/tonysafonov/claude-codex) | Moving a Claude Code setup to Codex breaks things silently | `/codex-migration:codex-migrate`, then `/codex-migration:codex-parity` | Repeatable parity checks after the move |
 
 ## Install
 
 ```bash
 claude plugin marketplace add tonysafonov/skills
-claude plugin install adr@tonysafonov        # or howmanyusers, mcp-diet, codex-migration
+claude plugin install adr@tonysafonov        # or howmanyusers, mcp-diet, goalpost, codex-migration
 ```
 
-All four at once:
+All five at once:
 
 ```bash
-for s in howmanyusers mcp-diet adr codex-migration; do claude plugin install "$s@tonysafonov"; done
+for s in howmanyusers mcp-diet adr goalpost codex-migration; do claude plugin install "$s@tonysafonov"; done
 ```
 
 - **Updates:** Claude Code starts third-party marketplaces with auto-update off. Turn it on in
